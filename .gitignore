@@ -1,0 +1,31 @@
+# Compiled binaries and intermediate build files
+Binaries/
+Intermediate/
+DerivedDataCache/
+Build/
+
+# Saved (logs, autosaves, config overrides, screenshots)
+Saved/
+
+# IDE / editor
+.vs/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+# Rider
+.idea/
+
+# Mac
+.DS_Store
+
+# Packaging
+Binaries/*
+Build/*
+!Build/BatchFiles
+
+# Plugin binaries (if you add third-party plugins with prebuilt binaries you don't own the source for, exclude those too — call it out per-plugin)
